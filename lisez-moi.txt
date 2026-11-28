@@ -1,0 +1,12 @@
+ÉLIXORA PARFUM — Version pour Netlify
+
+Déploiement
+1. Déposez le ZIP sur https://app.netlify.com/drop
+2. Vous pouvez aussi le décompresser et déposer le dossier qui contient index.html.
+3. Ouvrez le lien fourni par Netlify. Aucun build et aucune variable d’environnement ne sont nécessaires.
+
+Catalogue
+Le fichier catalogue.js contient les produits, prix en DH, disponibilités, descriptions et chemins des images. Pour effectuer une mise à jour, modifiez ce fichier et republiez le dossier.
+
+Commandes
+Le panier prépare un récapitulatif à envoyer via WhatsApp ou Instagram. Sur Instagram, le client copie le récapitulatif, ouvre le message Instagram, puis colle et envoie le texte. Le profil est également accessible depuis le panier. Cette version statique ne transfère ni l’espace de gestion ni l’historique des commandes du site ChatGPT. Les commandes sont suivies dans les messageries.

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Élixora Parfum — Boutique de parfums au Maroc</title><meta name="description" content="Parfums et coffrets Élixora. Commande par WhatsApp et livraison partout au Maroc."><link rel="icon" type="image/webp" href="./img/elixora-logo.webp"><link rel="stylesheet" href="./style.css"><script defer src="./catalogue.js"></script><script defer src="./shop.js"></script></head>
+<body>
+<div class="top"><span>Livraison partout au Maroc</span><span>Commandes via WhatsApp et Instagram</span></div>
+<header class="header"><a class="brand" href="./" aria-label="Élixora Parfum, accueil"><img class="brand-mark" src="./img/elixora-logo.webp" width="64" height="64" alt=""><span class="brand-name">ÉLIXORA<small>PARFUM</small></span></a>
+<form id="search-form" class="search" role="search"><input id="catalogue-search" type="search" placeholder="Rechercher un parfum…" aria-label="Rechercher un parfum"><button type="submit" aria-label="Lancer la recherche">Rechercher</button></form>
+<button class="bag" data-cart>Mon panier <span id="count">0</span></button></header>
+<nav class="main-nav" aria-label="Navigation principale">
+<a href="./" class="home-link">Accueil</a><a href="#collection" data-filter="Pour lui">Parfums Homme</a><a href="#collection" data-filter="Pour elle">Parfums Femme</a><a href="#collection" data-filter="Mixte">Parfums Mixtes</a><a href="#collection" data-filter="Packs">Packs &amp; offres</a><a href="#livraison">Livraison</a><a href="https://wa.me/212719484161" target="_blank" rel="noopener">Contact</a>
+</nav>
+<main>
+<section class="hero"><div class="hero-inner"><h1>Découvrez l’élégance<br><em>à chaque vaporisation</em></h1><p class="intro">Des parfums pour toutes les occasions.</p><a class="button light" href="#collection" data-filter="Tous">Explorer la collection</a></div></section>
+<section class="categories" aria-label="Explorer par catégorie">
+<a href="#collection" data-filter="Pour lui"><img src="./img/parfums/intensely.webp" alt="">Parfums Homme</a>
+<a href="#collection" data-filter="Pour elle"><img src="./img/parfums/jadore.webp" alt="">Parfums Femme</a>
+<a href="#collection" data-filter="Mixte"><img src="./img/parfums/erba-pura.webp" alt="">Parfums Mixtes</a>
+<a href="#collection" data-filter="Packs"><img src="./img/p5.webp" alt="">Packs &amp; offres</a>
+<a href="#collection" data-filter="Tous"><img src="./img/parfums/gucci-flora-gorgeous-jasmine.webp" alt="">Toute la collection</a>
+</section>
+<section class="collection" id="collection"><div class="section-head"><h2>Notre collection</h2></div>
+<div class="filters" aria-label="Filtrer les parfums"><button data-filter="Tous" class="active">Tous</button><button data-filter="Pour elle">Pour elle</button><button data-filter="Pour lui">Pour lui</button><button data-filter="Mixte">Mixte</button><button data-filter="Packs">Packs &amp; offres</button></div>
+<div class="catalogue-layout"><div id="products" class="grid" aria-live="polite"><p>Chargement de la collection…</p></div><aside class="gift"><h3>Offrez le luxe</h3><p>avec Élixora Parfum</p><a class="button light" href="#collection" data-filter="Packs">Découvrir les packs</a></aside></div>
+<p class="caption">Photos des flacons de référence. Visuel du pack à titre d’illustration.</p></section>
+<section id="livraison" class="delivery"><div><p class="eyebrow">DE LA BOUTIQUE À VOTRE PORTE</p><h2>Livraison partout au Maroc</h2><p>Composez votre panier et envoyez votre commande sur WhatsApp ou Instagram. Nous vous y confirmons la disponibilité et les modalités de livraison.</p></div><a class="button whatsapp" href="https://wa.me/212719484161" target="_blank" rel="noopener">Écrire sur WhatsApp</a><a class="button instagram" href="https://www.instagram.com/elixora.parfum/" target="_blank" rel="noopener">Écrire sur Instagram</a></section>
+</main>
+<footer><a class="brand" href="./"><img class="brand-mark" src="./img/elixora-logo.webp" width="64" height="64" alt=""><span class="brand-name">ÉLIXORA<small>PARFUM</small></span></a><span>© Élixora Parfum</span></footer>
+<dialog id="cart" class="cart"><div class="dialog-head"><h2>Votre panier</h2><button class="close" aria-label="Fermer" data-close>×</button></div><div id="cart-items"></div><form id="checkout" hidden><div class="total"><strong>Sous-total</strong><strong id="total"></strong></div><p class="muted">Modalités de livraison confirmées par message.</p><label>Nom complet<input name="name" autocomplete="name" required maxlength="100"></label><label>Ville<input name="city" autocomplete="address-level2" required maxlength="100"></label><label>Adresse de livraison<input name="address" autocomplete="street-address" required maxlength="240"></label><button type="submit" class="button whatsapp full" value="whatsapp">Commander sur WhatsApp</button><button type="submit" class="button instagram full" value="instagram">Commander sur Instagram</button></form><p class="notice" id="cart-notice" role="status"></p><a class="button whatsapp full" id="whatsapp-link" target="_blank" rel="noopener" hidden>Ouvrir WhatsApp pour envoyer</a><div id="instagram-order" hidden><label>Récapitulatif de la commande<textarea id="instagram-message" rows="7" readonly></textarea></label><button class="button secondary full" id="copy-instagram">Copier le récapitulatif</button><a class="button instagram full" href="https://ig.me/m/elixora.parfum" target="_blank" rel="noopener">Ouvrir le message Instagram</a><p><a href="https://www.instagram.com/elixora.parfum/" target="_blank" rel="noopener">Voir le profil @elixora.parfum</a></p><p class="muted">Sur Instagram, choisissez « Message », collez le récapitulatif et envoyez-le.</p></div></dialog>
+
+<a class="button whatsapp chat-link" href="https://wa.me/212719484161" target="_blank" rel="noopener">Discuter sur WhatsApp</a>
+<div id="toast" role="status"></div>
+</body></html>
