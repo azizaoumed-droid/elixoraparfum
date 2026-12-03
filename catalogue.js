@@ -59,7 +59,7 @@ window.elixoraCatalogue = {
       "id": "pack",
       "name": "Pack découverte · 4 parfums",
       "category": "Packs",
-      "description": "1 Million, Acqua di Giò, Wanted et Terre d’Hermès. Livraison offerte pour ce pack.",
+      "description": "Choisissez quatre parfums Femme, quatre parfums Homme ou deux de chaque. Livraison offerte pour ce pack.",
       "price": 199,
       "offer": 0,
       "badge": "Livraison offerte",

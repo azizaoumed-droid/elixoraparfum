@@ -78,3 +78,5 @@ footer .brand-mark {
   border-color: #8b285b;
   color: white;
 }
+
+#meta-consent{position:fixed;bottom:12px;left:12px;right:12px;max-width:520px;z-index:10000;background:#fff;color:#222;padding:18px;border:1px solid #c9b99e;border-radius:12px;box-shadow:0 4px 24px #0003}#meta-consent[hidden]{display:none}#meta-consent p{margin:8px 0 12px;font-size:14px}
